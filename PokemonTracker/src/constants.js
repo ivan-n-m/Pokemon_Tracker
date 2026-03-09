@@ -1,0 +1,8 @@
+export const WIN_STRING_TYPE_MATCH = "TYPE MATCH!";
+export const WIN_TYPE_MATCH = 0;
+export const WIN_STRING_NEW_WIN = "NEW POKÉMON WINS!";
+export const WIN_TYPE_NEW_WIN = 1;
+export const WIN_STRING_TYPE_PREVIOUS_WIN =  "PREVIOUS POKÉMON WINS!";
+export const WIN_TYPE_PREVIOUS_WIN = 2;
+export const WIN_STRING_TYPE_NO_ADVANTAGE = "NO ADVANTAGE";
+export const WIN_TYPE_NO_ADVANTAGE = 3;
